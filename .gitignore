@@ -6,6 +6,7 @@
 !/.gitignore
 !/.gitattributes
 !/README.md
+!/README.id.md
 !/docs
 !/client
 

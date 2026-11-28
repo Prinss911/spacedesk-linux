@@ -1,3 +1,5 @@
+[English](architecture.md) | [Bahasa Indonesia](architecture.id.md)
+
 # Architecture
 
 The whole client lives in one file, `client/spacedesk_client.py`. It separates cleanly into a protocol layer (pure stdlib, unit-testable anywhere), GStreamer pipeline classes (video and audio), and a GTK3 GUI. This page describes how those pieces fit together and why a few non-obvious decisions were made.

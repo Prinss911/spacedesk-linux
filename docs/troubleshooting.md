@@ -1,3 +1,5 @@
+[English](troubleshooting.md) | [Bahasa Indonesia](troubleshooting.id.md)
+
 # Troubleshooting
 
 Symptom → cause → fix, ordered by how often they come up. All paths and flags refer to version 0.4.11.

@@ -1,3 +1,5 @@
+[English](README.md) | [Bahasa Indonesia](README.id.md)
+
 # spacedesk-linux
 
 An unofficial, clean-room reimplementation of a spacedesk *client* for Linux: it turns a Linux desktop into a **second screen** for a Windows PC running the spacedesk server.
@@ -200,3 +202,8 @@ spacedesk-linux/
 | [docs/protocol.md](docs/protocol.md) | Discovery, framing, packet types, handshake, ACK semantics, audio, clean-room methodology |
 | [docs/troubleshooting.md](docs/troubleshooting.md) | Symptom → cause → fix, logs, GL/VA guidance, version verification |
 | [docs/changelog.md](docs/changelog.md) | Version history |
+
+## Contributors
+
+- **GLM 5.3 Flash** (Zhipu AI) — coding agent: client implementation, protocol reconstruction support, packaging, documentation.
+- **Prinss911** — project owner: direction, testing on real hardware, publishing.

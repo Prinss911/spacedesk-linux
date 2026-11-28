@@ -1,3 +1,5 @@
+[English](install.md) | [Bahasa Indonesia](install.id.md)
+
 # Install
 
 How to build, install, and run `spacedesk-client` on the Linux target, plus the full configuration reference.

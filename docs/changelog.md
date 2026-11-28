@@ -1,3 +1,5 @@
+[English](changelog.md) | [Bahasa Indonesia](changelog.id.md)
+
 # Changelog
 
 Newest first. Only verified milestones are listed; paired versions that shipped together share a section.

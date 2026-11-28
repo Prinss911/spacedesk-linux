@@ -1,3 +1,5 @@
+[English](protocol.md) | [Bahasa Indonesia](protocol.id.md)
+
 # The spacedesk wire protocol (clean-room notes)
 
 This page documents the protocol **as implemented** in `client/spacedesk_client.py`. Ground truth is a live spacedesk **server 2.2.34**; behavior of older servers is noted where the client still tolerates it.
