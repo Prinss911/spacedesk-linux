@@ -1,0 +1,18 @@
+# Whitelist layout: only the client product + docs are published.
+# Everything else in this workspace (the vendor installer, the local
+# reverse-engineering workspace, caches, backups) stays out of the repo.
+/*
+
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/docs
+!/client
+
+# Inside client/: product files only (no scratch captures, backups, caches)
+/client/.pytest_cache
+/client/*.bak*
+/client/discover_capture.txt
+/client/README.md
+__pycache__/
+

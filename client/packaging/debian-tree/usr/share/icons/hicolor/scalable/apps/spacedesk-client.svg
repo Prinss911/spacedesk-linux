@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- spacedesk-client icon: original clean-room artwork (a large primary
+     monitor + a smaller secondary monitor motif). No datronicsoft assets. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <rect x="8" y="8" width="240" height="240" rx="40" fill="#1a2b4a"/>
+  <!-- primary (Windows master) monitor -->
+  <rect x="34" y="46" width="152" height="102" rx="10" fill="#3d8bfd"/>
+  <rect x="42" y="54" width="136" height="78" rx="6" fill="#9fd0ff"/>
+  <rect x="95" y="148" width="30" height="18" fill="#3d8bfd"/>
+  <rect x="75" y="166" width="70" height="10" rx="5" fill="#3d8bfd"/>
+  <!-- secondary (Linux client) monitor, overlapping front-right -->
+  <rect x="148" y="116" width="78" height="56" rx="8" fill="#25c2a0"/>
+  <rect x="154" y="122" width="66" height="40" rx="5" fill="#b9f2e5"/>
+  <rect x="177" y="172" width="20" height="10" fill="#25c2a0"/>
+  <rect x="167" y="182" width="40" height="8" rx="4" fill="#25c2a0"/>
+  <!-- connection hint: small link dot between the screens -->
+  <circle cx="140" cy="112" r="7" fill="#ffb454"/>
+</svg>

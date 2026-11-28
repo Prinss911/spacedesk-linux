@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=spacedesk Client
+Comment=Unofficial spacedesk second-monitor client (clean-room)
+Exec=spacedesk-client
+Icon=spacedesk-client
+Categories=Network;Utility;
+Terminal=false
+StartupWMClass=spacedesk-client

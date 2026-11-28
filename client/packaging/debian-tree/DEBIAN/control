@@ -1,0 +1,18 @@
+Package: spacedesk-client
+Version: 0.4.11
+Architecture: all
+Maintainer: local <local@localhost>
+Depends: python3 (>= 3.8), python3-gi, python3-gst-1.0, gstreamer1.0-plugins-base, gstreamer1.0-plugins-good, gstreamer1.0-libav, gstreamer1.0-gtk3, gstreamer1.0-gl
+Section: net
+Priority: optional
+Description: Unofficial spacedesk second-monitor client for Linux (clean-room)
+ Prototype client that turns a Linux desktop into a spacedesk secondary
+ screen (tested against Windows server 2.2.34). GTK control panel with UDP
+ discovery, fullscreen VIEW-ONLY viewer (avdec_h264 + gtkglsink GPU
+ rendering by default, gtksink fallback; VA-API decoders opt-in via
+ --decoder, auto-paired with gtksink), a Stop overlay, optional audio
+ speaker playback (second TCP connection, raw PCM type-14), bounded
+ latency via late ACK mode, and per-second stream/decoder diagnostics.
+ H.264 is live-verified; the protocol was reverse engineered for
+ interoperability (clean-room, no vendor code or assets). Not affiliated
+ with datronicsoft; use at your own risk.

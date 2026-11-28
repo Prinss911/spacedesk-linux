@@ -1,0 +1,8 @@
+#!/bin/sh
+# spacedesk-client launcher (installed to /usr/bin by the .deb package).
+if [ -z "${DISPLAY:-}" ] && [ -z "${WAYLAND_DISPLAY:-}" ]; then
+    echo "spacedesk-client: no graphical display detected (DISPLAY/WAYLAND_DISPLAY unset)." >&2
+    echo "Headless CLI usage: python3 /usr/share/spacedesk-client/spacedesk_client.py --help" >&2
+    exit 1
+fi
+exec python3 /usr/share/spacedesk-client/spacedesk_client.py "$@"
